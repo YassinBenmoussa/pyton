@@ -1,0 +1,3 @@
+import random
+
+print("¡Ganaste!" if input("¿Cara o Cruz? ").lower() == random.choice(["cara", "cruz"]) else "Perdiste.")
